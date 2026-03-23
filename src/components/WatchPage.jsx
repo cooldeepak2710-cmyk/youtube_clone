@@ -40,7 +40,7 @@ export default function WatchPage() {
     <div className="p-6 flex flex-col items-center">
       <iframe
         width="800"
-        height="450"
+        height="451"
         src={`https://www.youtube.com/embed/${id}`}
         title="YouTube video player"
         allowFullScreen
